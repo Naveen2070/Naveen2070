@@ -19,8 +19,6 @@ x-powered-by: coffee
   "learning":   ["Cloud-Native", "AI/ML at scale"],
   "links": {
     "web":      "https://naveenr.in",
-    "linkedin": "https://linkedin.com/in/naveen-r-cud",
-    "mail":     "naveenrameshcud@gmail.com"
   },
   "started_at": "2022-04-22T02:41:31Z",
   "status":     "online"
